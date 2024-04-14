@@ -4,4 +4,5 @@
   * [Wood Sizes 101]( https://www.anikasdiylife.com/wood-sizes-explained/)
 
 # Projects
-   * [Media room raise ](https://rogueengineer.com/diy-theater-riser-construction/)
+   * [Media room raise ](https://rogueengineer.com/diy-theater-riser-construction/) (*)
+   * [Pocket door technique](https://www.youtube.com/watch?v=3w7hzFMmBJ0&ab_channel=GrantMauryBuilds)
